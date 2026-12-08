@@ -1,0 +1,7 @@
+a←'Hello, World!'
+b←'It''s a string with a doubled quote'
+c←''
+d←'⍝ ⋄ { } ← ⎕IO :If'
+e←'one' 'two' 'three'
+g←'unterminated
+h←1

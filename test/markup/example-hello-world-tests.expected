@@ -1,0 +1,17 @@
+<span class="hljs-keyword">:Namespace</span> <span class="hljs-title class_">HelloWorld_tests</span>
+<span class="hljs-comment">⍝ To run these tests in a Dyalog session, link the exercise folder and run DTest:</span>
+<span class="hljs-comment">⍝     ]LINK.Create # /path/to/hello-world</span>
+<span class="hljs-comment">⍝     ]DTest HelloWorld_tests</span>
+
+    <span class="hljs-built_in">⎕PATH</span><span class="hljs-operator">←</span><span class="hljs-string">&#x27;##&#x27;</span>
+
+    <span class="hljs-title function_">test_say_hi</span><span class="hljs-operator">←</span><span class="hljs-punctuation">{</span><span class="hljs-string">&#x27;Hello, World!&#x27;</span> Expect HelloWorld <span class="hljs-literal">⍬</span><span class="hljs-punctuation">}</span>
+
+    <span class="hljs-title function_">Expect</span><span class="hljs-operator">←</span><span class="hljs-punctuation">{</span>
+    <span class="hljs-comment">⍝ Returns &#x27;&#x27; if the actual value ⍵ matches the expected value ⍺, and a failure message if it doesn&#x27;t</span>
+        <span class="hljs-variable language_">⍺</span><span class="hljs-built_in">≡</span><span class="hljs-variable language_">⍵</span><span class="hljs-punctuation">:</span><span class="hljs-string">&#x27;&#x27;</span>
+        <span class="hljs-title function_">Lines</span><span class="hljs-operator">←</span><span class="hljs-punctuation">{</span><span class="hljs-string">&#x27;    &#x27;</span><span class="hljs-operator">∘</span><span class="hljs-built_in">,</span><span class="hljs-operator">¨</span><span class="hljs-built_in">↓</span><span class="hljs-built_in">⍕</span><span class="hljs-variable language_">⍵</span><span class="hljs-punctuation">}</span>
+        <span class="hljs-number">1</span><span class="hljs-built_in">↓</span><span class="hljs-built_in">∊</span><span class="hljs-punctuation">(</span><span class="hljs-built_in">⎕UCS</span> <span class="hljs-number">10</span><span class="hljs-punctuation">)</span><span class="hljs-built_in">,</span><span class="hljs-operator">¨</span><span class="hljs-punctuation">(</span><span class="hljs-built_in">⊂</span><span class="hljs-string">&#x27;Expected:&#x27;</span><span class="hljs-punctuation">)</span><span class="hljs-built_in">,</span><span class="hljs-punctuation">(</span>Lines <span class="hljs-variable language_">⍺</span><span class="hljs-punctuation">)</span><span class="hljs-built_in">,</span><span class="hljs-punctuation">(</span><span class="hljs-built_in">⊂</span><span class="hljs-string">&#x27;Actual:&#x27;</span><span class="hljs-punctuation">)</span><span class="hljs-built_in">,</span>Lines <span class="hljs-variable language_">⍵</span>
+    <span class="hljs-punctuation">}</span>
+
+<span class="hljs-keyword">:EndNamespace</span>

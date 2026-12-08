@@ -1,0 +1,9 @@
+<span class="hljs-meta">]LINK.Create</span> # /path/to/leap
+      <span class="hljs-meta">]DTest</span> Leap_tests -order=1
+      <span class="hljs-meta">)LOAD</span> dfns
+      <span class="hljs-meta">)ed</span> Leap
+      Leap_tests<span class="hljs-punctuation">.</span>test_year_divisible_by_400_is_leap_year <span class="hljs-literal">⍬</span>
+      x<span class="hljs-operator">←</span><span class="hljs-punctuation">(</span><span class="hljs-number">1</span> <span class="hljs-number">2</span>
+<span class="hljs-number">3</span> <span class="hljs-number">4</span><span class="hljs-punctuation">)</span>
+      y<span class="hljs-operator">←</span>v<span class="hljs-punctuation">[</span><span class="hljs-number">1</span>
+<span class="hljs-punctuation">]</span>

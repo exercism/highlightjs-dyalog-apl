@@ -1,0 +1,25 @@
+∇ r←left Plus right;sum;⎕IO
+  ⍝ Adds two numbers
+  sum←left+right
+  r←sum
+∇
+
+∇ r←Negate x
+  r←-x
+∇
+
+∇ Greet
+  ⎕←'Hello'
+∇
+
+∇ {r}←{l} Maybe (a b);t ⍝ optional parts
+  r←a
+∇
+
+∇ r←(f Twice) x
+  r←f f x
+∇
+
+    ∇ Indented;a
+      :Return
+    ∇

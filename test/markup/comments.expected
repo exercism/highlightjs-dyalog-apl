@@ -1,0 +1,4 @@
+<span class="hljs-comment">⍝ A comment on its own line</span>
+x<span class="hljs-operator">←</span><span class="hljs-number">1</span> <span class="hljs-comment">⍝ a comment after code</span>
+y<span class="hljs-operator">←</span><span class="hljs-string">&#x27;⍝ not a comment&#x27;</span> <span class="hljs-comment">⍝ but this is</span>
+<span class="hljs-punctuation">{</span><span class="hljs-variable language_">⍵</span><span class="hljs-built_in">+</span><span class="hljs-number">1</span><span class="hljs-punctuation">}</span> <span class="hljs-comment">⍝ comment with &#x27;quotes&#x27; and {braces}</span>

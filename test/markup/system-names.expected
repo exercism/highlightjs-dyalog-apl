@@ -1,0 +1,12 @@
+<span class="hljs-built_in">⎕IO</span><span class="hljs-operator">←</span><span class="hljs-number">0</span> <span class="hljs-punctuation">⋄</span> <span class="hljs-built_in">⎕ML</span><span class="hljs-operator">←</span><span class="hljs-number">1</span>
+<span class="hljs-string">&#x27;oops&#x27;</span><span class="hljs-built_in">⎕SIGNAL</span> <span class="hljs-number">11</span>
+text<span class="hljs-operator">←</span><span class="hljs-built_in">⊃</span><span class="hljs-built_in">⎕NGET</span><span class="hljs-string">&#x27;file.txt&#x27;</span><span class="hljs-number">1</span>
+<span class="hljs-built_in">⎕A</span><span class="hljs-built_in">,</span><span class="hljs-built_in">⎕D</span><span class="hljs-built_in">,</span><span class="hljs-built_in">⎕C</span> <span class="hljs-built_in">⎕A</span>
+ns<span class="hljs-operator">←</span><span class="hljs-built_in">⎕NS</span><span class="hljs-string">&#x27;&#x27;</span>
+ns<span class="hljs-punctuation">.</span>value<span class="hljs-operator">←</span><span class="hljs-number">1</span>
+<span class="hljs-variable language_">#</span><span class="hljs-punctuation">.</span>Utils<span class="hljs-punctuation">.</span>Trim<span class="hljs-string">&#x27;  x  &#x27;</span>
+<span class="hljs-variable language_">##</span><span class="hljs-punctuation">.</span>Parent<span class="hljs-punctuation">.</span>name
+<span class="hljs-built_in">⎕SE</span><span class="hljs-punctuation">.</span>UCMD<span class="hljs-string">&#x27;box on&#x27;</span>
+<span class="hljs-built_in">⎕THIS</span><span class="hljs-punctuation">.</span><span class="hljs-built_in">⎕DF</span><span class="hljs-string">&#x27;me&#x27;</span>
+<span class="hljs-built_in">⎕io</span><span class="hljs-operator">←</span><span class="hljs-number">1</span>
+z<span class="hljs-operator">←</span><span class="hljs-built_in">⎕JSON</span><span class="hljs-operator">⍠</span><span class="hljs-string">&#x27;Compact&#x27;</span><span class="hljs-number">0</span><span class="hljs-built_in">⊢</span>ns

@@ -1,0 +1,8 @@
+a<span class="hljs-operator">←</span><span class="hljs-number">0</span> <span class="hljs-number">1</span> <span class="hljs-number">42</span>
+b<span class="hljs-operator">←</span><span class="hljs-number">3.14</span> <span class="hljs-number">.5</span> <span class="hljs-number">2.</span>
+c<span class="hljs-operator">←</span><span class="hljs-number">¯1</span> <span class="hljs-number">¯2.5</span> <span class="hljs-number">¯.5</span>
+d<span class="hljs-operator">←</span><span class="hljs-number">1E9</span> <span class="hljs-number">1e3</span> <span class="hljs-number">2.5E¯3</span> <span class="hljs-number">¯1E¯10</span>
+e<span class="hljs-operator">←</span><span class="hljs-number">0J1</span> <span class="hljs-number">3J¯4</span> <span class="hljs-number">1.5E2J¯2.5E¯1</span>
+f<span class="hljs-operator">←</span><span class="hljs-literal">⍬</span>
+x1<span class="hljs-operator">←</span>x2<span class="hljs-built_in">+</span>abc123
+<span class="hljs-built_in">⎕IO</span><span class="hljs-operator">←</span><span class="hljs-number">0</span>

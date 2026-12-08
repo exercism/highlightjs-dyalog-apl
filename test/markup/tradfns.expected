@@ -1,0 +1,25 @@
+<span class="hljs-keyword">∇</span> r<span class="hljs-operator">←</span>left <span class="hljs-title function_">Plus</span> right<span class="hljs-punctuation">;</span>sum<span class="hljs-punctuation">;</span><span class="hljs-built_in">⎕IO</span>
+  <span class="hljs-comment">⍝ Adds two numbers</span>
+  sum<span class="hljs-operator">←</span>left<span class="hljs-built_in">+</span>right
+  r<span class="hljs-operator">←</span>sum
+<span class="hljs-keyword">∇</span>
+
+<span class="hljs-keyword">∇</span> r<span class="hljs-operator">←</span><span class="hljs-title function_">Negate</span> x
+  r<span class="hljs-operator">←</span><span class="hljs-built_in">-</span>x
+<span class="hljs-keyword">∇</span>
+
+<span class="hljs-keyword">∇</span> <span class="hljs-title function_">Greet</span>
+  <span class="hljs-built_in">⎕</span><span class="hljs-operator">←</span><span class="hljs-string">&#x27;Hello&#x27;</span>
+<span class="hljs-keyword">∇</span>
+
+<span class="hljs-keyword">∇</span> {r}<span class="hljs-operator">←</span>{l} <span class="hljs-title function_">Maybe</span> <span class="hljs-punctuation">(</span>a b<span class="hljs-punctuation">)</span><span class="hljs-punctuation">;</span>t <span class="hljs-comment">⍝ optional parts</span>
+  r<span class="hljs-operator">←</span>a
+<span class="hljs-keyword">∇</span>
+
+<span class="hljs-keyword">∇</span> r<span class="hljs-operator">←</span><span class="hljs-punctuation">(</span>f Twice<span class="hljs-punctuation">)</span> x
+  r<span class="hljs-operator">←</span>f f x
+<span class="hljs-keyword">∇</span>
+
+    <span class="hljs-keyword">∇</span> <span class="hljs-title function_">Indented</span><span class="hljs-punctuation">;</span>a
+      <span class="hljs-keyword">:Return</span>
+    <span class="hljs-keyword">∇</span>

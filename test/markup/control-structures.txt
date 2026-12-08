@@ -1,0 +1,50 @@
+:Namespace Shapes
+    :Class Circle : Shape
+        :Field Public radius←0
+        :Access Public
+
+        ∇ Make r
+            :Implements Constructor :Base r
+            radius←r
+        ∇
+
+        :Property Area
+        :Access Public
+            ∇ r←Get
+                r←○radius*2
+            ∇
+        :EndProperty
+    :EndClass
+:EndNamespace
+
+:If x>0
+    r←'positive'
+:ElseIf x<0
+    r←'negative'
+:Else
+    r←'zero'
+:EndIf
+:For i :In ⍳10 ⋄ total+←i ⋄ :EndFor
+:While i<10
+    :If done ⋄ :Leave ⋄ :EndIf
+    :Continue
+:EndWhile
+:Repeat
+    i-←1
+:Until i=0
+:Select x
+:Case 1
+    r←'one'
+:CaseList 2 3
+    r←'few'
+:Else
+    r←'many'
+:EndSelect
+:Trap 11
+    r←1÷0
+:Else
+    r←0
+:EndTrap
+:With ns ⋄ a←1 ⋄ :EndWith
+:if lower ⋄ :endif
+{word=6:rest ⋄ ⍵:If ⋄ x:Else}

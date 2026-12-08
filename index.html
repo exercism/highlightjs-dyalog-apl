@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dyalog APL playground</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/default.min.css"
+    />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  </head>
+  <body>
+    <pre><code class="language-dyalog-apl">Square←{⍵×⍵}
+Add ← {⍺+⍵}
+Factorial←{
+    ⍵≤1:1
+    ⍵×∇ ⍵-1
+}
+Default←{
+    ⍺←10
+    0::'error'
+    11 16::⎕DMX.EM
+    ⍺+⍵
+}
+Twice←{⍺⍺ ⍺⍺ ⍵}
+Compose←{⍺⍺ ⍵⍵ ⍵}
+Power←{⍵=0:⍺ ⋄ (⍺⍺ ⍺)∇∇(⍵-1)}
+Outer←{Inner←{⍵+1} ⋄ Inner¨⍵}
+result←{⍵+1}¨1 2 3
+mean←+⌿÷≢
+named∆var←my_name+⍙x
+total←{⍺+⍵}/1 2 3
+joined←{⍵∨.∧⍵}⍣≡m
+Nested←{{⍵,'}'}¨⍵} ⍝ a function
+Last←{⊃⌽⍵} ⋄ First←{⊃⍵}
+Multi←{ ⍝ opens here
+    ⍵
+}
+
+(+/÷≢)1 2 3 4
++\⍳5 ⋄ ×⌿m ⋄ -⍀m
+m+.×n
+v∘.×v
+a∘.Plus b
+1 2 3∘.{⍺,⍵}4 5 6
+f⍤1⊢x
+(⌽∘⍳)¨⍳3
+{⍺,≢⍵}⌸'mississippi'
+(3 3⍴⍳9)[2;3]
+{+/,⍵}⌺3 3⊢m
+⌈/⌊/⊃⌽⍉⊖↑↓⍴⍋⍒∊⍷∪∩~⍪⌷⊂⊆⍸⍟○!?|⊥⊤⊣⊢≡≢∧∨⍲⍱&lt;≤=≥&gt;≠⍎⍕⌹
+x+←1 ⋄ y,←2
+(a b)←1 2
+'x'@2⊢'abc'
+⎕←3○2 ⋄ ⍞←'prompt'
+f⍥g⍛h⍠1&amp;x
+→0
+
+⎕IO←0 ⋄ ⎕ML←1
+'oops'⎕SIGNAL 11
+text←⊃⎕NGET'file.txt'1
+⎕A,⎕D,⎕C ⎕A
+ns←⎕NS''
+ns.value←1
+#.Utils.Trim'  x  '
+##.Parent.name
+⎕SE.UCMD'box on'
+⎕THIS.⎕DF'me'
+⎕io←1
+z←⎕JSON⍠'Compact'0⊢ns
+
+:Namespace Shapes
+    :Class Circle : Shape
+        :Field Public radius←0
+        :Access Public
+
+        ∇ Make r
+            :Implements Constructor
+            radius←r
+        ∇
+
+        :Property Area
+        :Access Public
+            ∇ r←Get
+                r←○radius*2
+            ∇
+        :EndProperty
+    :EndClass
+:EndNamespace
+
+:If x&gt;0
+    r←'positive'
+:ElseIf x&lt;0
+    r←'negative'
+:Else
+    r←'zero'
+:EndIf
+:For i :In ⍳10 ⋄ total+←i ⋄ :EndFor
+:While i&lt;10
+    :If done ⋄ :Leave ⋄ :EndIf
+    :Continue
+:EndWhile
+:Repeat
+    i-←1
+:Until i=0
+:Select x
+:Case 1
+    r←'one'
+:CaseList 2 3
+    r←'few'
+:Else
+    r←'many'
+:EndSelect
+:Trap 11
+    r←1÷0
+:Else
+    r←0
+:EndTrap
+:With ns ⋄ a←1 ⋄ :EndWith
+:if lower ⋄ :endif
+{word=6:rest ⋄ ⍵:If ⋄ x:Else}
+
+∇ r←left Plus right;sum;⎕IO
+  ⍝ Adds two numbers
+  sum←left+right
+  r←sum
+∇
+
+∇ r←Negate x
+  r←-x
+∇
+
+∇ Greet
+  ⎕←'Hello'
+∇
+
+∇ {r}←{l} Maybe (a b);t ⍝ optional parts
+  r←a
+∇
+
+∇ r←(f Twice) x
+  r←f f x
+∇
+
+    ∇ Indented;a
+      :Return
+    ∇
+
+a←0 1 42
+b←3.14 .5 2.
+c←¯1 ¯2.5 ¯.5
+d←1E9 1e3 2.5E¯3 ¯1E¯10
+e←0J1 3J¯4 1.5E2J¯2.5E¯1
+f←⍬
+x1←x2+abc123
+⎕IO←0
+
+a←'Hello, World!'
+b←'It''s a string with a doubled quote'
+c←''
+d←'⍝ ⋄ { } ← ⎕IO :If'
+e←'one' 'two' 'three'
+g←'unterminated
+h←1
+
+⍝ A comment on its own line
+x←1 ⍝ a comment after code
+y←'⍝ not a comment' ⍝ but this is
+{⍵+1} ⍝ comment with 'quotes' and {braces}
+</code></pre>
+    <script type="module">
+      import hljsDefineDyalogApl from "./src/dyalog-apl.ts";
+      hljs.registerLanguage("dyalog-apl", hljsDefineDyalogApl);
+      hljs.highlightAll();
+    </script>
+  </body>
+</html>

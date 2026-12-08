@@ -1,0 +1,26 @@
+Square←{⍵×⍵}
+Add ← {⍺+⍵}
+Factorial←{
+    ⍵≤1:1
+    ⍵×∇ ⍵-1
+}
+Default←{
+    ⍺←10
+    0::'error'
+    11 16::⎕DMX.EM
+    ⍺+⍵
+}
+Twice←{⍺⍺ ⍺⍺ ⍵}
+Compose←{⍺⍺ ⍵⍵ ⍵}
+Power←{⍵=0:⍺ ⋄ (⍺⍺ ⍺)∇∇(⍵-1)}
+Outer←{Inner←{⍵+1} ⋄ Inner¨⍵}
+result←{⍵+1}¨1 2 3
+mean←+⌿÷≢
+named∆var←my_name+⍙x
+total←{⍺+⍵}/1 2 3
+joined←{⍵∨.∧⍵}⍣≡m
+Nested←{{⍵,'}'}¨⍵} ⍝ a function
+Last←{⊃⌽⍵} ⋄ First←{⊃⍵}
+Multi←{ ⍝ opens here
+    ⍵
+}

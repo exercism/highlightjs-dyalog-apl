@@ -1,0 +1,12 @@
+⎕IO←0 ⋄ ⎕ML←1
+'oops'⎕SIGNAL 11
+text←⊃⎕NGET'file.txt'1
+⎕A,⎕D,⎕C ⎕A
+ns←⎕NS''
+ns.value←1
+#.Utils.Trim'  x  '
+##.Parent.name
+⎕SE.UCMD'box on'
+⎕THIS.⎕DF'me'
+⎕io←1
+z←⎕JSON⍠'Compact'0⊢ns

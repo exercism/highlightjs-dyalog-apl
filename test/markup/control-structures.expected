@@ -1,0 +1,50 @@
+<span class="hljs-keyword">:Namespace</span> <span class="hljs-title class_">Shapes</span>
+    <span class="hljs-keyword">:Class</span> <span class="hljs-title class_">Circle</span> <span class="hljs-punctuation">:</span> Shape
+        <span class="hljs-keyword">:Field</span> Public radius<span class="hljs-operator">←</span><span class="hljs-number">0</span>
+        <span class="hljs-keyword">:Access</span> Public
+
+        <span class="hljs-keyword">∇</span> <span class="hljs-title function_">Make</span> r
+            <span class="hljs-keyword">:Implements</span> Constructor <span class="hljs-keyword">:Base</span> r
+            radius<span class="hljs-operator">←</span>r
+        <span class="hljs-keyword">∇</span>
+
+        <span class="hljs-keyword">:Property</span> Area
+        <span class="hljs-keyword">:Access</span> Public
+            <span class="hljs-keyword">∇</span> r<span class="hljs-operator">←</span><span class="hljs-title function_">Get</span>
+                r<span class="hljs-operator">←</span><span class="hljs-built_in">○</span>radius<span class="hljs-built_in">*</span><span class="hljs-number">2</span>
+            <span class="hljs-keyword">∇</span>
+        <span class="hljs-keyword">:EndProperty</span>
+    <span class="hljs-keyword">:EndClass</span>
+<span class="hljs-keyword">:EndNamespace</span>
+
+<span class="hljs-keyword">:If</span> x<span class="hljs-built_in">&gt;</span><span class="hljs-number">0</span>
+    r<span class="hljs-operator">←</span><span class="hljs-string">&#x27;positive&#x27;</span>
+<span class="hljs-keyword">:ElseIf</span> x<span class="hljs-built_in">&lt;</span><span class="hljs-number">0</span>
+    r<span class="hljs-operator">←</span><span class="hljs-string">&#x27;negative&#x27;</span>
+<span class="hljs-keyword">:Else</span>
+    r<span class="hljs-operator">←</span><span class="hljs-string">&#x27;zero&#x27;</span>
+<span class="hljs-keyword">:EndIf</span>
+<span class="hljs-keyword">:For</span> i <span class="hljs-keyword">:In</span> <span class="hljs-built_in">⍳</span><span class="hljs-number">10</span> <span class="hljs-punctuation">⋄</span> total<span class="hljs-built_in">+</span><span class="hljs-operator">←</span>i <span class="hljs-punctuation">⋄</span> <span class="hljs-keyword">:EndFor</span>
+<span class="hljs-keyword">:While</span> i<span class="hljs-built_in">&lt;</span><span class="hljs-number">10</span>
+    <span class="hljs-keyword">:If</span> done <span class="hljs-punctuation">⋄</span> <span class="hljs-keyword">:Leave</span> <span class="hljs-punctuation">⋄</span> <span class="hljs-keyword">:EndIf</span>
+    <span class="hljs-keyword">:Continue</span>
+<span class="hljs-keyword">:EndWhile</span>
+<span class="hljs-keyword">:Repeat</span>
+    i<span class="hljs-built_in">-</span><span class="hljs-operator">←</span><span class="hljs-number">1</span>
+<span class="hljs-keyword">:Until</span> i<span class="hljs-built_in">=</span><span class="hljs-number">0</span>
+<span class="hljs-keyword">:Select</span> x
+<span class="hljs-keyword">:Case</span> <span class="hljs-number">1</span>
+    r<span class="hljs-operator">←</span><span class="hljs-string">&#x27;one&#x27;</span>
+<span class="hljs-keyword">:CaseList</span> <span class="hljs-number">2</span> <span class="hljs-number">3</span>
+    r<span class="hljs-operator">←</span><span class="hljs-string">&#x27;few&#x27;</span>
+<span class="hljs-keyword">:Else</span>
+    r<span class="hljs-operator">←</span><span class="hljs-string">&#x27;many&#x27;</span>
+<span class="hljs-keyword">:EndSelect</span>
+<span class="hljs-keyword">:Trap</span> <span class="hljs-number">11</span>
+    r<span class="hljs-operator">←</span><span class="hljs-number">1</span><span class="hljs-built_in">÷</span><span class="hljs-number">0</span>
+<span class="hljs-keyword">:Else</span>
+    r<span class="hljs-operator">←</span><span class="hljs-number">0</span>
+<span class="hljs-keyword">:EndTrap</span>
+<span class="hljs-keyword">:With</span> ns <span class="hljs-punctuation">⋄</span> a<span class="hljs-operator">←</span><span class="hljs-number">1</span> <span class="hljs-punctuation">⋄</span> <span class="hljs-keyword">:EndWith</span>
+<span class="hljs-keyword">:if</span> lower <span class="hljs-punctuation">⋄</span> <span class="hljs-keyword">:endif</span>
+<span class="hljs-punctuation">{</span>word<span class="hljs-built_in">=</span><span class="hljs-number">6</span><span class="hljs-punctuation">:</span>rest <span class="hljs-punctuation">⋄</span> <span class="hljs-variable language_">⍵</span><span class="hljs-punctuation">:</span>If <span class="hljs-punctuation">⋄</span> x<span class="hljs-punctuation">:</span>Else<span class="hljs-punctuation">}</span>

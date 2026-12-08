@@ -1,0 +1,7 @@
+<span class="hljs-keyword">:Namespace</span> <span class="hljs-title class_">Strain</span>
+
+    <span class="hljs-title function_">Keep</span><span class="hljs-operator">←</span><span class="hljs-punctuation">{</span><span class="hljs-variable language_">⍵</span><span class="hljs-operator">/</span><span class="hljs-operator">⍨</span><span class="hljs-variable language_">⍺⍺</span><span class="hljs-operator">¨</span><span class="hljs-variable language_">⍵</span><span class="hljs-punctuation">}</span>
+
+    <span class="hljs-title function_">Discard</span><span class="hljs-operator">←</span><span class="hljs-punctuation">{</span><span class="hljs-variable language_">⍵</span><span class="hljs-operator">/</span><span class="hljs-operator">⍨</span><span class="hljs-built_in">~</span><span class="hljs-variable language_">⍺⍺</span><span class="hljs-operator">¨</span><span class="hljs-variable language_">⍵</span><span class="hljs-punctuation">}</span>
+
+<span class="hljs-keyword">:EndNamespace</span>

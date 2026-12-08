@@ -1,0 +1,7 @@
+a<span class="hljs-operator">←</span><span class="hljs-string">&#x27;Hello, World!&#x27;</span>
+b<span class="hljs-operator">←</span><span class="hljs-string">&#x27;It&#x27;&#x27;s a string with a doubled quote&#x27;</span>
+c<span class="hljs-operator">←</span><span class="hljs-string">&#x27;&#x27;</span>
+d<span class="hljs-operator">←</span><span class="hljs-string">&#x27;⍝ ⋄ { } ← ⎕IO :If&#x27;</span>
+e<span class="hljs-operator">←</span><span class="hljs-string">&#x27;one&#x27;</span> <span class="hljs-string">&#x27;two&#x27;</span> <span class="hljs-string">&#x27;three&#x27;</span>
+g<span class="hljs-operator">←</span><span class="hljs-string">&#x27;unterminated</span>
+h<span class="hljs-operator">←</span><span class="hljs-number">1</span>

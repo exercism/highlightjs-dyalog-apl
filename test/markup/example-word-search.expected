@@ -1,0 +1,19 @@
+<span class="hljs-title function_">WordSearch</span><span class="hljs-operator">←</span><span class="hljs-punctuation">{</span>
+    grid<span class="hljs-operator">←</span><span class="hljs-variable language_">⍵</span>
+    directions<span class="hljs-operator">←</span><span class="hljs-punctuation">(</span><span class="hljs-built_in">,</span><span class="hljs-operator">∘.</span><span class="hljs-built_in">,</span><span class="hljs-operator">⍨</span><span class="hljs-number">¯1</span> <span class="hljs-number">0</span> <span class="hljs-number">1</span><span class="hljs-punctuation">)</span><span class="hljs-built_in">~</span><span class="hljs-built_in">⊂</span><span class="hljs-number">0</span> <span class="hljs-number">0</span>
+    <span class="hljs-title function_">Find</span><span class="hljs-operator">←</span><span class="hljs-punctuation">{</span>
+        word<span class="hljs-operator">←</span><span class="hljs-variable language_">⍵</span> <span class="hljs-punctuation">⋄</span> steps<span class="hljs-operator">←</span><span class="hljs-number">¯1</span><span class="hljs-built_in">+</span><span class="hljs-built_in">⍳</span><span class="hljs-built_in">≢</span>word
+        <span class="hljs-title function_">Fits</span><span class="hljs-operator">←</span><span class="hljs-punctuation">{</span>
+            start dir<span class="hljs-operator">←</span><span class="hljs-variable language_">⍵</span>
+            cells<span class="hljs-operator">←</span><span class="hljs-punctuation">(</span><span class="hljs-built_in">⊂</span>start<span class="hljs-punctuation">)</span><span class="hljs-built_in">+</span>steps<span class="hljs-built_in">×</span><span class="hljs-built_in">⊂</span>dir
+            <span class="hljs-built_in">~</span><span class="hljs-built_in">∧</span><span class="hljs-operator">/</span>cells<span class="hljs-built_in">∊</span><span class="hljs-built_in">⍳</span><span class="hljs-built_in">⍴</span>grid<span class="hljs-punctuation">:</span><span class="hljs-number">0</span>
+            word<span class="hljs-built_in">≡</span>grid<span class="hljs-punctuation">[</span>cells<span class="hljs-punctuation">]</span>
+        <span class="hljs-punctuation">}</span>
+        tries<span class="hljs-operator">←</span><span class="hljs-built_in">,</span><span class="hljs-punctuation">(</span><span class="hljs-built_in">⍳</span><span class="hljs-built_in">⍴</span>grid<span class="hljs-punctuation">)</span><span class="hljs-operator">∘.</span><span class="hljs-punctuation">{</span><span class="hljs-variable language_">⍺</span> <span class="hljs-variable language_">⍵</span><span class="hljs-punctuation">}</span>directions
+        found<span class="hljs-operator">←</span>Fits<span class="hljs-operator">¨</span>tries
+        <span class="hljs-built_in">~</span><span class="hljs-built_in">∨</span><span class="hljs-operator">/</span>found<span class="hljs-punctuation">:</span><span class="hljs-number">4</span><span class="hljs-built_in">⍴</span><span class="hljs-number">0</span>
+        start dir<span class="hljs-operator">←</span><span class="hljs-built_in">⊃</span>found<span class="hljs-operator">/</span>tries
+        start<span class="hljs-built_in">,</span>start<span class="hljs-built_in">+</span>dir<span class="hljs-built_in">×</span><span class="hljs-built_in">⊃</span><span class="hljs-built_in">⌽</span>steps
+    <span class="hljs-punctuation">}</span>
+    <span class="hljs-built_in">↑</span>Find<span class="hljs-operator">¨</span><span class="hljs-variable language_">⍺</span>
+<span class="hljs-punctuation">}</span>
